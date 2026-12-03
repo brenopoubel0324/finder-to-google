@@ -1,8 +1,25 @@
-# Instalar o APK de lançamento
+<a name="instalar-o-apk-de-lançamento"></a>
 
-**Para migrar sem recadastrar configurações:** atualize primeiro o debug para 1.1.1-rc.2/code 9, exporte e verifique o JSON em Configurações → Backup e migração. Só depois reinstale e importe na release correspondente. Siga [o roteiro de migração](MIGRACAO_DEBUG_RELEASE.md). As instruções manuais abaixo continuam sendo uma alternativa para versões antigas sem exportação.
+# Instalar e atualizar o Finder to Google
 
-Use o arquivo **Finder-to-Google-1.1.0-release.apk** disponibilizado pelo proprietário na release do [repositório oficial](https://github.com/brenopoubel0324/finder-to-google/releases). APKs do GitHub Actions são debug e não substituem o instalador release. Uma release em rascunho ainda está em validação; não é um lançamento público aprovado.
+## Escolha o instalador
+
+A versão disponível para **teste público** é a
+[v1.1.0-rc.5](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5).
+O lançamento estável ainda está em validação.
+
+- **Instalação nova ou atualização da linha release:** [APK release](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-release.apk) · [SHA-256 release](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-release.apk.sha256).
+- **Instalação debug existente:** [APK debug](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-debug.apk) · [SHA-256 debug](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-debug.apk.sha256).
+
+A variante release da rc.5 é assinada com o certificado da linha release.
+Ambas as variantes da rc.5 são candidatas de teste.
+
+**Migração com backup em desenvolvimento.** Quando tiver os dois APKs
+correspondentes à candidata **1.1.1-rc.2**, código 9, atualize primeiro a
+instalação debug e verifique o JSON exportado em **Configurações → Backup e
+migração**. Em seguida, siga o [roteiro de migração](MIGRACAO_DEBUG_RELEASE.md)
+para instalar e importar na variante release. Para versões antigas sem
+exportação, use o procedimento manual abaixo.
 
 ## Antes de instalar
 
@@ -11,6 +28,10 @@ Use o arquivo **Finder-to-Google-1.1.0-release.apk** disponibilizado pelo propri
 - Não é necessário root, ADB, acessibilidade ou app adicional durante o uso.
 
 ## Se você usa o APK debug
+
+Para atualizar sua instalação debug, escolha o APK debug da rc.5 com o
+mesmo certificado. Para migrar manualmente para a linha release, siga
+os passos abaixo.
 
 Debug e release têm o mesmo identificador, mas certificados diferentes. O Android não permite instalar a release por cima do debug.
 

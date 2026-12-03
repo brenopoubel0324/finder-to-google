@@ -2,7 +2,14 @@
 
 Open supported Samsung Finder web searches in the **Google app** and send other links to **the browser you choose**. Finder to Google handles the handoff locally as Android's default browser.
 
-**[Get the public release candidate (v1.1.0-rc.5)](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5)** · APKs, SHA-256 checksums, and test notes are on the release page.
+## Downloads
+
+| Channel | Availability |
+| --- | --- |
+| **Public test build** | **v1.1.0-rc.5**. For a new installation, use the signed release variant of this candidate. For an existing debug installation, use the matching debug APK to keep settings. [APKs, checksums and test notes](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5) |
+| **Stable** | The final release is still in validation. |
+| **Development and migration** | **v1.1.1-rc.2** is a development candidate with settings export and import. Its migration uses the matching builds. [Migration notes](docs/MIGRACAO_DEBUG_RELEASE.md) |
+| **Legacy debug installations** | Use the public rc.5 debug APK if its certificate matches your installation. [Update and migration guide](docs/INSTALACAO_RELEASE.md#se-você-usa-o-apk-debug) |
 
 <a name="compatibilidade-observada"></a>
 
@@ -14,7 +21,7 @@ A Finder search opened in the Google app on a Galaxy S25 running Android 17 with
 
 Requires **Android 10 or later**, the Google app, and a browser that can open HTTP and HTTPS links. The app's interface is in Brazilian Portuguese.
 
-1. Download the APK from the release page. If you're updating, choose the build signed with the same certificate as your installation. The debug and release APKs use different certificates. Switching between them requires a reinstall, which removes local settings. For rc.5, write down your current browser choice, compatibility setting, and custom link patterns before uninstalling.
+1. Choose the APK and verify its checksum using the [installation guide](docs/INSTALACAO_RELEASE.md). If you're updating, keep the same signing certificate. The debug and release variants use different certificates. If you plan to switch, preserve your settings before uninstalling.
 2. Open the app and choose **Configurar em 3 etapas** (Set up in 3 steps). Select the browser you want for ordinary links, then grant Finder to Google the default-browser role in Android's prompt.
 3. Search for a test term in Finder and tap the web suggestion. Then tap an ordinary link in another app to check that it still opens in your chosen browser.
 <a name="aprender-e-gerenciar-padrões-sem-recompilar"></a>
@@ -49,7 +56,7 @@ Routing and link patterns stay on your device. The router has no internet permis
 
 - **Public release candidate v1.1.0-rc.5.** The release page distinguishes the debug update from the separately signed release APK. Verify the SHA-256 for the version you choose.
 - **v1.1.1-rc.2 development candidate.** This adds explicit settings export and import for a debug-to-release migration. It requires the matching builds. See the [migration steps](docs/MIGRACAO_DEBUG_RELEASE.md) before attempting a reinstall.
-- [Changelog](CHANGELOG.md) · [Final release installation guide](docs/INSTALACAO_RELEASE.md) · [v1.1.0 release criteria](docs/LANCAMENTO_1.1.0.md) · [Device validation](docs/VALIDACAO_DISPOSITIVO.md)
+- [Changelog](CHANGELOG.md) · [Installation and update guide](docs/INSTALACAO_RELEASE.md) · [v1.1.0 release criteria](docs/LANCAMENTO_1.1.0.md) · [Device validation](docs/VALIDACAO_DISPOSITIVO.md)
 
 <a name="compilar"></a>
 
