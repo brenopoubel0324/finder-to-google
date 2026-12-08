@@ -6,10 +6,10 @@ Open supported Samsung Finder web searches in the **Google app** and send other 
 
 | Channel | Availability |
 | --- | --- |
-| **Public test build** | **v1.1.0-rc.5**. For a new installation, use the signed release variant of this candidate. For an existing debug installation, use the matching debug APK to keep settings. [APKs, checksums and test notes](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5) |
+| **New installation (public test build)** | **v1.1.0-rc.5**. [Download Release APK](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-release.apk) · [SHA-256](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-release.apk.sha256) · [Release notes and tests](https://github.com/brenopoubel0324/finder-to-google/releases/tag/v1.1.0-rc.5) |
+| **Update an existing Debug installation** | **v1.1.0-rc.5 Debug**. [Download Debug APK](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-debug.apk) · [SHA-256](https://raw.githubusercontent.com/brenopoubel0324/finder-to-google/096482ef317b8b5125037058e600423ee284a2a5/Finder-to-Google-1.1.0-rc.5-debug.apk.sha256). Install over your Debug copy with a matching certificate to keep settings. [Update and migration guide](docs/INSTALACAO_RELEASE.md#se-você-usa-o-apk-debug) |
 | **Stable** | The final release is still in validation. |
 | **Development and migration** | **v1.1.1-rc.2** is a development candidate with settings export and import. Its migration uses the matching builds. [Migration notes](docs/MIGRACAO_DEBUG_RELEASE.md) |
-| **Legacy debug installations** | Use the public rc.5 debug APK if its certificate matches your installation. [Update and migration guide](docs/INSTALACAO_RELEASE.md#se-você-usa-o-apk-debug) |
 
 <a name="compatibilidade-observada"></a>
 
